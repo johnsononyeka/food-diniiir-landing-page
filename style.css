@@ -1,0 +1,121 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #ffffff;
+  color: #1b2a5c;
+  text-align: center;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 20px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+}
+
+.icons i {
+  margin-left: 15px;
+  font-size: 20px;
+}
+
+/* Hero */
+.hero {
+  background: #f2f3ff;
+  padding: 50px 20px;
+}
+
+.logo {
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+.hero h1 {
+  letter-spacing: 3px;
+  margin-bottom: 5px;
+}
+
+.hero p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Content */
+.content {
+  padding: 30px 20px;
+}
+
+.content h2 {
+  margin-bottom: 15px;
+}
+
+.content p {
+  font-size: 22px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+  color: #555;
+}
+
+.food-img {
+  width: 240px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
+.info p {
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+/* Buttons */
+.primary-btn {
+  background: #0d1b52;
+  color: white;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 8px;
+  margin-top: 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.secondary-btn {
+  background: transparent;
+  border: 1px solid #ccc;
+  padding: 12px 30px;
+  border-radius: 8px;
+  margin-top: 15px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* Footer */
+.footer {
+  padding: 25px 15px;
+  font-size: 13px;
+  color: #666;
+}
+
+.socials {
+  margin-top: 15px;
+}
+
+.socials i {
+  font-size: 20px;
+  margin: 0 10px;
+  color: #1b2a5c;
+  cursor: pointer;
+}
